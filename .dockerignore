@@ -1,0 +1,17 @@
+.git
+.gitignore
+README.md
+LICENSE
+schema.pdf
+*.md
+__pycache__
+*.pyc
+.venv
+venv
+.env
+haproxy
+nginx
+proxy.yaml
+compose.yaml
+Dockerfile
+Dockerfile.python

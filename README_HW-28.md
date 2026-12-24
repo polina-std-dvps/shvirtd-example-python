@@ -34,7 +34,7 @@
 ![Скрин к 4му заданию 1](https://github.com/polina-std-dvps/shvirtd-example-python/blob/main/screenshots/Task_4.png)
 
 
-![Скрин к 4му заданию 2](https://github.com/polina-std-dvps/shvirtd-example-python/blob/main/screenshots/task_4.2.png)
+![Скрин к 4му заданию 2](https://github.com/polina-std-dvps/shvirtd-example-python/blob/main/screenshots/task_4.1.png)
 
 ![ссылка на fork](https://github.com/polina-std-dvps/shvirtd-example-python)
 

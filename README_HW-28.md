@@ -45,3 +45,13 @@
 ![Скрин к 6му заданию 1](https://github.com/polina-std-dvps/shvirtd-example-python/blob/main/screenshots/Task_6.0.png)
 
 ![Скрин к 6му заданию 2](https://github.com/polina-std-dvps/shvirtd-example-python/blob/main/screenshots/task_6.1.png)
+
+![Скрин к 6му заданию 3]()
+
+![Скрин к 6му заданию 4]()
+
+![Скрин к 6му заданию 5]()
+
+![Скрин к 6му заданию 6]()
+
+![Скрин к 6му заданию 7]()
